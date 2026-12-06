@@ -9,6 +9,16 @@ author_profile: true
 
 <br>
 
+![Nunes2026BMCGen](http://fjnovais.github.io/images/Nunes2026.png){: .align-right height="375px" width="356px"}
+
+<b>[Multi-omics integration reveals a coordinated host-microbe axis underlying feed efficiency in Angus cattle](http://fjnovais.github.io/publication/2026-12-06-Omics-Integration)</b> < Alanne T. Nunes, Gabriela M. Marcilli, Mirele D. Poleti, Camila A. Faleiros, Lucas B. Borsatto, Osiel S. Gonçalves, <b>Novais F.J.</b>, Rafael V. Sousa, José B. S. Ferraz & Heidge Fukumasu (2026) <i><span style="color:#B10E06"> BMC Genomics </span></i>
+
+This study aimed to integrate fecal 16S rRNA gene sequencing and targeted serum metabolomics to identify microbial-metabolic signatures associated with residual feed intake (RFI) in Angus bulls.
+
+<br>
+
+<br>
+
 ![Novais2026REM](http://fjnovais.github.io/images/1-s2.0-S1550742426001259-gr2.jpg){: .align-left height="375px" width="356px"}
 
 <b>[Seasonal and Diurnal Vegetation Cover Preferences by Beef Cattle While Grazing Native Aspen Parkland Rangeland](http://fjnovais.github.io//publication/2026-09-28-Seasonal-daily-Selection)</b> < Sydney G. Lopes, Cameron N. Carlyle,<b>Novais F.J.</b>, Battur, A, John S. Church, Carolyn J. Fitzsimmons, Edward W. Bork (2026) <i><span style="color:#B10E06"> Rangeland Ecology & Management </span></i>
